@@ -10,4 +10,4 @@ This is mostly for myself, to keep track of the services I'm depending on for th
 Not app-specific:
 
 * [Dreamhost](http://dreamhost.com) - $10/year - domain registrar for isitchristmas.com
-* [Webfaction](http://webfaction.com) - $0 extra - DNS host for isitchristmas.com
+* [Webfaction](http://webfaction.com) - $0 extra - DNS host for isitchristmas.com (and my other websites, no charge per-website)
