@@ -5,7 +5,7 @@ This is mostly for myself, to keep track of the services I'm depending on for th
 * [Nodejitsu](http://nodejitsu.com) - $3/month **per drone** - app host for `web` and `sockets`
 * [Pingdom](http://pingdom.com) - $5/month - monitor downtime for `web` and `sockets`
 * [OpenRedis](http://openredis.com) - $8/month - Redis host, micro plan
-* [MongoLab](https://mongolab.com) - $10/month - Mongo host, free plan through Nodejitsu
+* [MongoLab](https://mongolab.com) - $10/month - Mongo host
 * [Logentries](https://logentries.com/) - $0 - Log management, free plan (1GB/month)
 * [MaxMind](http://www.maxmind.com/en/country) - $62 one-time - Country code lookup database, $50 + $12 updates
 
