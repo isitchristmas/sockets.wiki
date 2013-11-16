@@ -13,7 +13,7 @@ General (all year)
 
 * [iwantmyname](http://iwantmyname.com) - $15/year, $49/year - domain registry for isitchristmas.com, isitchristmas.io
 * [Amazon EC2](http://aws.amazon.com) - $0 extra - lives on same box as konklone.com
-
+* [Apple App Store](#) - $99/year - stupid Apple membership fee
 
 ## Services Used (2012)
 
