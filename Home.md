@@ -5,6 +5,7 @@ This is mostly for myself, to keep track of the services I'm depending on for th
 * [Nodejitsu](http://nodejitsu.com) - $____ - app host for `sockets`
 * [Pingdom](http://pingdom.com) - $10/month - monitor downtime for `web` and `sockets`
 * [OpenRedis](http://openredis.com) - $8/month - Redis host, micro plan
+* [Rediscloud](https://garantiadata.com/) - $8/month - Redis host, 100MB Standard plan
 * [Logentries](https://logentries.com/) - $0 - Log management, free plan (1GB/month)
 * [MaxMind](http://www.maxmind.com/en/country) - $62 one-time - Country code lookup database, $50 + $12 updates
 * [Amazon EC2](http://aws.amazon.com) - $__/year - special instance for `web` app, mongo db
