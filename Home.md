@@ -2,19 +2,18 @@
 
 This is mostly for myself, to keep track of the services I'm depending on for this project. Most of them are paid, and should be closed or downgraded to free after Christmas.
 
-* [Nodejitsu](http://nodejitsu.com) - $____ - app host for `sockets`
-* [Pingdom](http://pingdom.com) - $10/month - monitor downtime for `web` and `sockets`
-* [OpenRedis](http://openredis.com) - $8/month - Redis host, micro plan
+* [Nodejitsu](http://nodejitsu.com) - $lots/month - app host for `sockets`
+* [Heroku](https://www.heroku.com) - $some/month - backup app host for `sockets`
+* [Pingdom](http://pingdom.com) - $0/month - monitor downtime for `web`
 * [Rediscloud](https://garantiadata.com/) - $8/month - Redis host, 100MB Standard plan
-* [Logentries](https://logentries.com/) - $0 - Log management, free plan (1GB/month)
 * [MaxMind](http://www.maxmind.com/en/country) - $62 one-time - Country code lookup database, $50 + $12 updates
-* [Amazon EC2](http://aws.amazon.com) - $__/year - special instance for `web` app, mongo db
+* [Amazon EC2](http://aws.amazon.com) - $__/year - special instance for `web` app, recorder redis
 
 General (all year)
 
 * [iwantmyname](http://iwantmyname.com) - $15/year, $49/year - domain registry for isitchristmas.com, isitchristmas.io
 * [Amazon EC2](http://aws.amazon.com) - $0 extra - lives on same box as konklone.com
-* [Apple App Store](#) - $99/year - stupid Apple membership fee
+* [Apple App Store](https://itunes.apple.com/us/app/is-it-christmas/id344978638?ls=1&mt=8) - $99/year - stupid Apple membership fee
 
 ## Services Used (2012)
 
